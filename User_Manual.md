@@ -20,11 +20,13 @@ You must set up RDP on your first use. RDP will not work until this is completed
 1. Go to the **Arceus +** tab and enter a username in the Username field.
    > **Note:** Do NOT use your existing Windows user account name. This process will create a completely new user account for the exam.
 2. Click the **Setup this PC** button.
-3. Hide the application using the shortcut (`Alt + M`).
+3. Hide the application using the shortcut (`Right Alt + M`).
 4. An RDP Setup Installer will open on your screen.
 5. Click **Next** and wait for the complete setup to finish.
-4. **Use RDP:** Take all exams inside the RDP environment to drop detection chances to 0%.
-5. **Bypass Exam Browsers:** Go to the **Arceus +** tab and turn ON the toggle for your specific exam browser. *(Not needed for standard browsers like Chrome).*
+6. Once the installation is finished, press `Right Alt + M` to show the application again.
+   > *Video Reference:* You can watch [this setup video](https://drive.google.com/file/d/1iVWg9XUPQz_ynf6veRvod4XjiHLfUBJ2/view?usp=drivesdk) to see how the RDP setup works (Note: This is an older video, but useful for reference).
+7. **Use RDP:** Take all exams inside the RDP environment to drop detection chances to 0%.
+8. **Bypass Exam Browsers:** Go to the **Arceus +** tab and turn ON the toggle for your specific exam browser. *(Not needed for standard browsers like Chrome).*
    
    ![Arceus Plus Tab](images/arceus_plus.png)
 
